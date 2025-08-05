@@ -1,0 +1,2610 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>السحاب للإستشارات الإدارية | شريكك نحو التميز</title>
+  <meta name="description" content="شركة متخصصة في تقديم الاستشارات الإدارية، التخطيط الاستراتيجي، تطوير المؤسسات والأفراد، وقياس مؤشرات الأداء">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    :root {
+      --primary-color: #2563eb;
+      --primary-dark: #1d4ed8;
+      --secondary-color: #f59e0b;
+      --dark-color: #1e293b;
+      --light-color: #f8fafc;
+      --gray-color: #64748b;
+      --success-color: #10b981;
+      --transition: all 0.3s ease;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Tajawal', sans-serif;
+      color: var(--dark-color);
+      background-color: var(--light-color);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    .section {
+      padding: 80px 0;
+      display: none;
+    }
+    
+    .section.active {
+      display: block;
+    }
+    
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--dark-color);
+      margin-bottom: 1.5rem;
+      position: relative;
+      text-align: center;
+    }
+    
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 4px;
+      background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+      border-radius: 2px;
+    }
+    
+    .section-subtitle {
+      font-size: 1.2rem;
+      color: var(--gray-color);
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 3rem;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      font-size: 1rem;
+    }
+    
+    .btn-primary {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    .btn-primary:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(37, 99, 235, 0.2);
+    }
+    
+    .btn-outline {
+      background-color: transparent;
+      color: var(--primary-color);
+      border: 2px solid var(--primary-color);
+    }
+    
+    .btn-outline:hover {
+      background-color: var(--primary-color);
+      color: white;
+    }
+    
+    /* Top Bar */
+    .top-bar {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 10px 0;
+      font-size: 0.9rem;
+    }
+    
+    .top-bar-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .contact-info {
+      display: flex;
+      gap: 20px;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+    
+    .contact-item:hover {
+      color: var(--secondary-color);
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 15px;
+    }
+    
+    .social-link {
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+    
+    .social-link:hover {
+      color: var(--secondary-color);
+      transform: translateY(-3px);
+    }
+    
+    /* Header */
+    header {
+      background-color: white;
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    
+    .logo {
+      height: 60px;
+    }
+    
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    
+    .nav-link {
+      padding: 10px 20px;
+      font-weight: 600;
+      color: var(--dark-color);
+      transition: var(--transition);
+      border-radius: 6px;
+      position: relative;
+      cursor: pointer;
+    }
+    
+    .nav-link::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 20px;
+      width: 0;
+      height: 2px;
+      background-color: var(--primary-color);
+      transition: var(--transition);
+    }
+    
+    .nav-link:hover {
+      color: var(--primary-color);
+    }
+    
+    .nav-link:hover::before {
+      width: calc(100% - 40px);
+    }
+    
+    .nav-link.active {
+      color: var(--primary-color);
+    }
+    
+    .nav-link.active::before {
+      width: calc(100% - 40px);
+    }
+    
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--dark-color);
+      cursor: pointer;
+    }
+    
+    /* Hero Section - Slider */
+    .hero {
+      position: relative;
+      height: 90vh;
+      min-height: 600px;
+      overflow: hidden;
+    }
+    
+    .hero-slider {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+    
+    .hero-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1s ease-in-out;
+    }
+    
+    .hero-slide::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(37, 99, 235, 0.3);
+    }
+    
+    .hero-slide.active {
+      opacity: 1;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: white;
+      padding: 0 20px;
+    }
+    
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.5rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+    
+    .hero-btns {
+      display: flex;
+      gap: 20px;
+      margin-top: 2rem;
+    }
+    
+    .scroll-down {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      animation: bounce 2s infinite;
+      color: white;
+      font-size: 1.5rem;
+      z-index: 2;
+      cursor: pointer;
+    }
+    
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0) translateX(-50%);
+      }
+      40% {
+        transform: translateY(-20px) translateX(-50%);
+      }
+      60% {
+        transform: translateY(-10px) translateX(-50%);
+      }
+    }
+    
+    /* About Section */
+    .about {
+      background-color: white;
+      position: relative;
+      z-index: 2;
+      margin-top: -50px;
+      border-radius: 20px 20px 0 0;
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.05);
+    }
+    
+    .about-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+    
+    .about-text {
+      width: 100%;
+      max-width: 900px;
+      text-align: center;
+    }
+    
+    .about-title {
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+      color: var(--dark-color);
+    }
+    
+    .about-description {
+      color: var(--gray-color);
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+    
+    /* Values Section */
+    .values {
+      background-color: #f1f5f9;
+    }
+    
+    .values-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 3rem;
+    }
+    
+    .value-card {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.05), rgba(245, 158, 11, 0.05));
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      transition: var(--transition);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .value-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .value-icon {
+      font-size: 2.5rem;
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+      background: rgba(37, 99, 235, 0.1);
+      width: 80px;
+      height: 80px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+    
+    .value-title {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--dark-color);
+    }
+    
+    .value-description {
+      color: var(--gray-color);
+    }
+    
+    /* Services Section */
+    .services {
+      background-color: white;
+    }
+    
+    .services-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 3rem;
+    }
+    
+    .service-card {
+      background-color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+    
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .service-image {
+      height: 200px;
+      overflow: hidden;
+    }
+    
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .service-card:hover .service-image img {
+      transform: scale(1.1);
+    }
+    
+    .service-content {
+      padding: 25px;
+    }
+    
+    .service-title {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--dark-color);
+    }
+    
+    .service-description {
+      color: var(--gray-color);
+      margin-bottom: 1.5rem;
+    }
+    
+    .service-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--primary-color);
+      font-weight: 600;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    
+    .service-link i {
+      margin-right: 8px;
+      transition: var(--transition);
+    }
+    
+    .service-link:hover {
+      color: var(--primary-dark);
+    }
+    
+    .service-link:hover i {
+      transform: translateX(5px);
+    }
+    
+    /* Packages Section */
+    .packages {
+      background-color: #f1f5f9;
+    }
+    
+    .packages-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+      margin-top: 3rem;
+    }
+    
+    .package-card {
+      background-color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+      position: relative;
+    }
+    
+    .package-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .package-badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      background-color: var(--secondary-color);
+      color: white;
+      padding: 5px 15px;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    
+    .package-content {
+      padding: 25px;
+    }
+    
+    .package-title {
+      font-size: 1.8rem;
+      margin-bottom: 1rem;
+      color: var(--dark-color);
+    }
+    
+    .package-price {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+    }
+    
+    .package-features {
+      margin-bottom: 2rem;
+    }
+    
+    .package-feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      color: var(--gray-color);
+    }
+    
+    .package-feature i {
+      color: var(--success-color);
+    }
+    
+    /* Video Section */
+    .video-section {
+      background-color: white;
+      padding: 80px 0;
+    }
+    
+    .video-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+    
+    .video-box {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      height: 0;
+      padding-bottom: 56.25%;
+    }
+    
+    .video-box iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    
+    .quick-contact-form {
+      background-color: #f8fafc;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    .form-label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--dark-color);
+    }
+    
+    .form-control {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      font-family: 'Tajawal', sans-serif;
+      transition: var(--transition);
+    }
+    
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+    
+    textarea.form-control {
+      min-height: 150px;
+      resize: vertical;
+    }
+    
+    /* Blog Section */
+    .blog {
+      background-color: #f1f5f9;
+      padding: 80px 0;
+    }
+    
+    .blog-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 3rem;
+    }
+    
+    .blog-card {
+      background-color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+    
+    .blog-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .blog-image {
+      height: 200px;
+      overflow: hidden;
+    }
+    
+    .blog-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .blog-card:hover .blog-image img {
+      transform: scale(1.1);
+    }
+    
+    .blog-content {
+      padding: 25px;
+    }
+    
+    .blog-title {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: var(--dark-color);
+    }
+    
+    .blog-excerpt {
+      color: var(--gray-color);
+      margin-bottom: 1.5rem;
+    }
+    
+    .blog-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--primary-color);
+      font-weight: 600;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    
+    .blog-link i {
+      margin-right: 8px;
+      transition: var(--transition);
+    }
+    
+    .blog-link:hover {
+      color: var(--primary-dark);
+    }
+    
+    .blog-link:hover i {
+      transform: translateX(5px);
+    }
+    
+    /* Contact Section */
+    .contact {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.9), rgba(245, 158, 11, 0.8)), url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') no-repeat center center/cover;
+      color: white;
+    }
+    
+    .contact-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+      margin-top: 3rem;
+    }
+    
+    .contact-info-box {
+      background-color: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 30px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    
+    .contact-title {
+      font-size: 1.8rem;
+      margin-bottom: 1.5rem;
+    }
+    
+    .contact-details {
+      margin-bottom: 2rem;
+    }
+    
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    
+    .contact-icon {
+      font-size: 1.2rem;
+      color: var(--secondary-color);
+      margin-top: 3px;
+    }
+    
+    .contact-text h4 {
+      font-size: 1.1rem;
+      margin-bottom: 5px;
+    }
+    
+    .contact-text p {
+      opacity: 0.9;
+    }
+    
+    .social-media {
+      display: flex;
+      gap: 15px;
+      margin-top: 2rem;
+    }
+    
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: rgba(255, 255, 255, 0.1);
+      transition: var(--transition);
+    }
+    
+    .social-link:hover {
+      background-color: var(--secondary-color);
+      transform: translateY(-3px);
+    }
+    
+    .contact-form-box {
+      background-color: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    /* Video Library Section */
+    .video-library {
+      background-color: #f1f5f9;
+    }
+    
+    .videos-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 30px;
+      margin-top: 3rem;
+    }
+    
+    .video-card {
+      background-color: white;
+      border-radius: 15px;
+      overflow: hidden;
+      transition: var(--transition);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border: 1px solid #e2e8f0;
+    }
+    
+    .video-thumbnail {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+    }
+    
+    .video-thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .play-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgba(0, 0, 0, 0.5);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      transition: var(--transition);
+    }
+    
+    .video-card:hover .play-icon {
+      background-color: var(--primary-color);
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    
+    .video-card:hover .video-thumbnail img {
+      transform: scale(1.05);
+    }
+    
+    .video-card-content {
+      padding: 20px;
+    }
+    
+    .video-card-title {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      color: var(--dark-color);
+    }
+    
+    .video-card-description {
+      color: var(--gray-color);
+      font-size: 0.9rem;
+    }
+    
+    /* Consultation Section */
+    .consultation {
+      background-color: white;
+    }
+    
+    .consultation-form {
+      max-width: 800px;
+      margin: 40px auto 0;
+      background-color: white;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    }
+    
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      font-family: 'Tajawal', sans-serif;
+      transition: var(--transition);
+    }
+    
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    }
+    
+    /* Modal - Updated Design */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.7);
+      z-index: 2000;
+      overflow-y: auto;
+      padding: 20px;
+    }
+    
+    .modal.active {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    
+    .modal-content {
+      background-color: white;
+      border-radius: 15px;
+      max-width: 800px;
+      width: 90%;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+      border: 2px solid var(--primary-color);
+    }
+    
+    .modal-header {
+      background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+      color: white;
+      padding: 20px;
+      border-radius: 15px 15px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .modal-title {
+      font-size: 1.8rem;
+      margin: 0;
+    }
+    
+    .close-modal {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    
+    .close-modal:hover {
+      transform: rotate(90deg);
+    }
+    
+    .modal-body {
+      padding: 30px;
+    }
+    
+    .modal-image {
+      width: 100%;
+      height: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .modal-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: var(--transition);
+    }
+    
+    .modal-content:hover .modal-image img {
+      transform: scale(1.05);
+    }
+    
+    .modal-description {
+      color: var(--gray-color);
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+    }
+    
+    .modal-features {
+      margin: 30px 0;
+      padding: 20px;
+      background-color: rgba(37, 99, 235, 0.05);
+      border-radius: 10px;
+    }
+    
+    .modal-features h4 {
+      font-size: 1.3rem;
+      color: var(--primary-dark);
+      margin-bottom: 15px;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    
+    .modal-features h4::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 50px;
+      height: 3px;
+      background-color: var(--secondary-color);
+    }
+    
+    .modal-feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 15px;
+      padding: 10px;
+      border-radius: 8px;
+      transition: var(--transition);
+    }
+    
+    .modal-feature:hover {
+      background-color: rgba(245, 158, 11, 0.05);
+    }
+    
+    .modal-feature i {
+      color: var(--success-color);
+      margin-top: 5px;
+      font-size: 1.2rem;
+    }
+    
+    .modal-feature-content {
+      flex: 1;
+    }
+    
+    .modal-feature-title {
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    
+    .modal-why {
+      padding: 20px;
+      background-color: rgba(16, 185, 129, 0.05);
+      border-radius: 10px;
+      border-left: 4px solid var(--success-color);
+    }
+    
+    .modal-why h4 {
+      font-size: 1.3rem;
+      color: var(--success-color);
+      margin-bottom: 15px;
+    }
+    
+    /* Footer */
+    footer {
+      background-color: var(--dark-color);
+      color: white;
+      padding: 60px 0 20px;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    
+    .footer-logo {
+      height: 60px;
+      margin-bottom: 20px;
+    }
+    
+    .footer-about p {
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+    
+    .footer-title {
+      font-size: 1.5rem;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+    
+    .footer-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      right: 0;
+      width: 50px;
+      height: 3px;
+      background-color: var(--secondary-color);
+    }
+    
+    .footer-links {
+      list-style: none;
+    }
+    
+    .footer-link {
+      display: block;
+      margin-bottom: 12px;
+      opacity: 0.8;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    
+    .footer-link:hover {
+      opacity: 1;
+      color: var(--secondary-color);
+      transform: translateX(-5px);
+    }
+    
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 15px;
+      opacity: 0.8;
+    }
+    
+    .footer-contact-icon {
+      color: var(--secondary-color);
+      font-size: 1.2rem;
+    }
+    
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      opacity: 0.7;
+      font-size: 0.9rem;
+    }
+    
+    /* WhatsApp Button */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background-color: #25d366;
+      color: white;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);
+      z-index: 100;
+      transition: var(--transition);
+    }
+    
+    .whatsapp-btn:hover {
+      transform: translateY(-5px) scale(1.1);
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+    }
+    
+    /* Back to Top Button */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background-color: var(--primary-color);
+      color: white;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      box-shadow: 0 5px 20px rgba(37, 99, 235, 0.3);
+      z-index: 100;
+      opacity: 0;
+      visibility: hidden;
+      transition: var(--transition);
+    }
+    
+    .back-to-top.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .back-to-top:hover {
+      background-color: var(--primary-dark);
+      transform: translateY(-5px);
+    }
+    
+    /* Responsive Styles */
+    @media (max-width: 1200px) {
+      .hero-title {
+        font-size: 3rem;
+      }
+    }
+    
+    @media (max-width: 992px) {
+      .section {
+        padding: 60px 0;
+      }
+      
+      .section-title {
+        font-size: 2rem;
+      }
+      
+      .hero-title {
+        font-size: 2.5rem;
+      }
+      
+      .hero-subtitle {
+        font-size: 1.2rem;
+      }
+      
+      .video-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      
+      .consultation-form {
+        padding: 30px;
+      }
+      
+      .modal-image {
+        height: 250px;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .top-bar-content {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+      }
+      
+      .mobile-menu-btn {
+        display: block;
+      }
+      
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 350px;
+        height: 100vh;
+        background-color: white;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+        box-shadow: -5px 0 30px rgba(0, 0, 0, 0.1);
+        transition: var(--transition);
+        z-index: 1000;
+      }
+      
+      .nav-menu.active {
+        right: 0;
+      }
+      
+      .nav-link {
+        padding: 15px 0;
+        width: 100%;
+      }
+      
+      .hero {
+        height: auto;
+        padding: 120px 0 80px;
+      }
+      
+      .hero-title {
+        font-size: 2.2rem;
+      }
+      
+      .hero-btns {
+        flex-direction: column;
+      }
+      
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .contact-info-box {
+        order: 2;
+      }
+      
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      
+      .modal-image {
+        height: 200px;
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .section-title {
+        font-size: 1.8rem;
+      }
+      
+      .hero-title {
+        font-size: 2rem;
+      }
+      
+      .values-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .services-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .packages-container {
+        grid-template-columns: 1fr;
+      }
+      
+      .footer-content {
+        grid-template-columns: 1fr;
+      }
+      
+      .modal-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+      }
+      
+      .modal-title {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="contact-info">
+        <a href="tel:+966123456789" class="contact-item">
+          <i class="fas fa-phone"></i>
+          +966 12 345 6789
+        </a>
+        <a href="mailto:info@alsahab-consulting.com" class="contact-item">
+          <i class="fas fa-envelope"></i>
+          info@alsahab-consulting.com
+        </a>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <a href="#" class="logo-link" data-target="home">
+        <img src="assets/logo.png" alt="السحاب للإستشارات الإدارية" class="logo">
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <nav class="nav-menu" id="navMenu">
+        <button class="mobile-menu-btn" id="closeMenuBtn">
+          <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="nav-link active" data-target="home">الرئيسية</div>
+        <div class="nav-link" data-target="about">من نحن</div>
+        <div class="nav-link" data-target="services">الخدمات الاستشارية</div>
+        <div class="nav-link" data-target="packages">الباقات الاستشارية</div>
+        <div class="nav-link" data-target="video-library">مكتبة الفيديوهات</div>
+        <div class="nav-link" data-target="blog">المدونة</div>
+        <div class="nav-link" data-target="consultation">احجز استشارة</div>
+        <div class="nav-link" data-target="contact">تواصل معنا</div>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Hero Section -->
+  <section class="hero section active" id="home">
+    <div class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80');"></div>
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2015&q=80');"></div>
+    </div>
+    
+    <div class="container hero-content">
+      <h1 class="hero-title">السحاب للإستشارات الإدارية</h1>
+      <p class="hero-subtitle">نحن نأخذ بيدك إلى قمم السحاب من خلال حلول استشارية متكاملة</p>
+      
+      <div class="hero-btns">
+        <div class="btn btn-primary" data-target="services">استكشف خدماتنا</div>
+        <div class="btn btn-outline" data-target="consultation">حجز استشارة</div>
+      </div>
+      
+      <div class="scroll-down" data-target="about">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+  
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <h2 class="section-title">من نحن</h2>
+      <p class="section-subtitle">تعرف على شركة السحاب للإستشارات الإدارية</p>
+      
+      <div class="about-content">
+        <div class="about-text">
+          <h3 class="about-title">من نحن</h3>
+          <p class="about-description">
+            نحنُ في السحاب للإستشارات الإدارية سنكون شريكك الإستراتيجي في تقديم خدماتنا، سنساعدك بتقديم الخطط الإستراتيجية (الشخصية - المؤسسية - الدولية) والإستشارات الإدارية والحلول التقنية والتدريب في مجالات التنمية البشرية والإدارية وتنمية وتطوير منظمات الأعمال والأفراد وتحسين الأداء والتميز المؤسسي.
+          </p>
+          <p class="about-description">
+            تأسست شركة السحاب للإستشارات الإدارية عام 2010 بهدف تقديم حلول استشارية مبتكرة تلبي احتياجات المؤسسات في ظل التحديات الاقتصادية المعاصرة. فريقنا يتكون من خبراء استشاريين معتمدين دولياً في مجالات التخطيط الاستراتيجي، إدارة التغيير، تطوير الموارد البشرية، وقياس مؤشرات الأداء.
+          </p>
+          <p class="about-description">
+            نؤمن بأن نجاح المؤسسات لا يأتي من خلال الحلول الجاهزة، بل من خلال فهم عميق لطبيعة عمل كل مؤسسة وبيئتها التنافسية. لذلك نعمل مع عملائنا كشركاء استراتيجيين نشاركهم رحلتهم نحو التميز والريادة.
+          </p>
+          <div class="btn btn-primary" data-target="services">اكتشف المزيد</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Vision & Mission Section -->
+  <section class="values section" id="values">
+    <div class="container">
+      <h2 class="section-title">رؤيتنا ورسالتنا</h2>
+      <p class="section-subtitle">أسسنا التي نرتكز عليها في تقديم خدماتنا الاستشارية</p>
+      
+      <div class="values-container">
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-eye"></i>
+          </div>
+          <h3 class="value-title">رؤيتنا</h3>
+          <p class="value-description">
+            أن نكون مؤسسة رائدة في مجال الاستشارات الإدارية نساهم في تحقيق التميز والتنمية المستدامة لمنظمات الأعمال والأفراد
+          </p>
+        </div>
+        
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3 class="value-title">رسالتنا</h3>
+          <p class="value-description">
+            نسعى في السحاب لتقديم خدمات ذات جودة عالية لتطوير منظمات الأعمال والأفراد من خلال باقة متخصصة من الخدمات
+          </p>
+        </div>
+        
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-bullseye"></i>
+          </div>
+          <h3 class="value-title">أهدافنا</h3>
+          <p class="value-description">
+            الريادة والتميز في تقديم الخدمات الاستشارية، المساهمة في التنمية الإدارية والاقتصادية، تقديم حلول متكاملة تجمع بين الكفاءة والموثوقية
+          </p>
+        </div>
+        
+        <div class="value-card">
+          <div class="value-icon">
+            <i class="fas fa-thumbs-up"></i>
+          </div>
+          <h3 class="value-title">قيمنا</h3>
+          <p class="value-description">
+            أسناد الأمر إلى أهله - التحسين المستمر - روح الفريق - الكفاءة والفاعلية - التكامل - المسؤولية - الشفافية
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Services Section -->
+  <section class="services section" id="services">
+    <div class="container">
+      <h2 class="section-title">خدماتنا الاستشارية</h2>
+      <p class="section-subtitle">نقدم مجموعة متكاملة من الخدمات الاستشارية لتطوير أعمالك</p>
+      
+      <div class="services-container">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="خدمة التشخيص المؤسسي">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">خدمة التشخيص المؤسسي</h3>
+            <p class="service-description">
+              نحو فهم أعمق لمؤسستك وخطوة واثقة نحو التطوير
+            </p>
+            <div class="service-link" data-service="1">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="خدمة الجودة والتميز المؤسسي">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">خدمة الجودة والتميز المؤسسي</h3>
+            <p class="service-description">
+              ارفع مستوى مؤسستك من الجيد إلى الاستثنائي
+            </p>
+            <div class="service-link" data-service="2">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="تصميم مؤشرات الأداء">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">تصميم مؤشرات الأداء</h3>
+            <p class="service-description">
+              قراراتك تعتمد على ما يمكنك قياسه بوضوح
+            </p>
+            <div class="service-link" data-service="3">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 4 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="بناء السياسات والأدلة">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">بناء السياسات والأدلة وإجراءات العمل</h3>
+            <p class="service-description">
+              أساس راسخ لإدارة فاعلة وشفافة
+            </p>
+            <div class="service-link" data-service="4">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 5 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80" alt="التسويق وإدارة المبيعات">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">التسويق وإدارة المبيعات</h3>
+            <p class="service-description">
+              نقودك نحو أسواق أوسع ومبيعات أقوى
+            </p>
+            <div class="service-link" data-service="5">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 6 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2015&q=80" alt="الحوكمة والامتثال التنظيمي">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">الحوكمة والامتثال التنظيمي</h3>
+            <p class="service-description">
+              نحو إدارة فعالة وامتثال شامل
+            </p>
+            <div class="service-link" data-service="6">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 7 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="تحسين الكفاءة والفاعلية">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">تحسين الكفاءة والفاعلية</h3>
+            <p class="service-description">
+              نحو أداء متميز وزيادة الإنتاجية
+            </p>
+            <div class="service-link" data-service="7">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 8 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="إعداد دراسة الجدوى">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">إعداد دراسة الجدوى الاقتصادية</h3>
+            <p class="service-description">
+              نحو اتخاذ قرارات استثمارية مدروسة
+            </p>
+            <div class="service-link" data-service="8">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 9 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="إعادة الهيكلة">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">إعادة الهيكلة للمنظمات المتعثرة</h3>
+            <p class="service-description">
+              نحو استعادة القدرة التنافسية
+            </p>
+            <div class="service-link" data-service="9">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 10 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="استشارات الموارد البشرية">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">استشارات إدارة الموارد البشرية</h3>
+            <p class="service-description">
+              نحو تحسين إدارة الكفاءات البشرية
+            </p>
+            <div class="service-link" data-service="10">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Service 11 -->
+        <div class="service-card">
+          <div class="service-image">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="بناء خارطة التدفق">
+          </div>
+          <div class="service-content">
+            <h3 class="service-title">بناء خارطة التدفق ومصفوفة الصلاحيات</h3>
+            <p class="service-description">
+              نحو تنظيم فعال وقرارات محسوبة
+            </p>
+            <div class="service-link" data-service="11">
+              عرض التفاصيل
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Packages Section -->
+  <section class="packages section" id="packages">
+    <div class="container">
+      <h2 class="section-title">الباقات الاستشارية</h2>
+      <p class="section-subtitle">اختر الباقة المناسبة لاحتياجات مؤسستك</p>
+      
+      <div class="packages-container">
+        <div class="package-card">
+          <div class="package-badge">الأكثر طلباً</div>
+          <div class="package-content">
+            <h3 class="package-title">الباقة الأساسية</h3>
+            <div class="package-price">5,000 ر.س</div>
+            
+            <div class="package-features">
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>تحليل أولي للوضع الحالي</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>تقرير مفصل عن نقاط القوة والضعف</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>5 ساعات استشارية</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>خطة تحسين أولية</span>
+              </div>
+            </div>
+            
+            <div class="btn btn-primary" data-target="consultation">اختر هذه الباقة</div>
+          </div>
+        </div>
+        
+        <div class="package-card">
+          <div class="package-content">
+            <h3 class="package-title">الباقة المتكاملة</h3>
+            <div class="package-price">10,000 ر.س</div>
+            
+            <div class="package-features">
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>تحليل شامل للوضع الحالي</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>تقرير مفصل مع توصيات عملية</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>15 ساعة استشارية</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>خطة تحسين شاملة</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>متابعة لمدة شهر</span>
+              </div>
+            </div>
+            
+            <div class="btn btn-primary" data-target="consultation">اختر هذه الباقة</div>
+          </div>
+        </div>
+        
+        <div class="package-card">
+          <div class="package-content">
+            <h3 class="package-title">الباقة المتميزة</h3>
+            <div class="package-price">20,000 ر.س</div>
+            
+            <div class="package-features">
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>تحليل وتقييم شامل</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>تقرير مفصل مع خطة تنفيذية</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>30 ساعة استشارية</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>ورشة عمل تدريبية</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>متابعة لمدة 3 أشهر</span>
+              </div>
+              <div class="package-feature">
+                <i class="fas fa-check-circle"></i>
+                <span>دعم فني متخصص</span>
+              </div>
+            </div>
+            
+            <div class="btn btn-primary" data-target="consultation">اختر هذه الباقة</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Video Library Section -->
+  <section class="video-library section" id="video-library">
+    <div class="container">
+      <h2 class="section-title">مكتبة الفيديوهات</h2>
+      <p class="section-subtitle">استمع إلى خبرائنا في مجال الاستشارات الإدارية</p>
+      
+      <div class="videos-container">
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80" alt="التخطيط الاستراتيجي">
+            <div class="play-icon">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="video-card-content">
+            <h3 class="video-card-title">أساسيات التخطيط الاستراتيجي للمؤسسات</h3>
+            <p class="video-card-description">تعلم كيفية وضع خطة استراتيجية فعالة لمؤسستك</p>
+          </div>
+        </div>
+        
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="قياس الأداء">
+            <div class="play-icon">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="video-card-content">
+            <h3 class="video-card-title">كيفية قياس مؤشرات الأداء الرئيسية</h3>
+            <p class="video-card-description">أفضل الممارسات لقياس وتقييم أداء مؤسستك</p>
+          </div>
+        </div>
+        
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2015&q=80" alt="إدارة التغيير">
+            <div class="play-icon">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="video-card-content">
+            <h3 class="video-card-title">إدارة التغيير التنظيمي بنجاح</h3>
+            <p class="video-card-description">كيفية قيادة التغيير وتجاوز مقاومة الموظفين</p>
+          </div>
+        </div>
+        
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="تحسين العمليات">
+            <div class="play-icon">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="video-card-content">
+            <h3 class="video-card-title">تحسين العمليات الإدارية</h3>
+            <p class="video-card-description">استراتيجيات لزيادة الكفاءة وتقليل التكاليف</p>
+          </div>
+        </div>
+        
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="التميز المؤسسي">
+            <div class="play-icon">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="video-card-content">
+            <h3 class="video-card-title">نحو التميز المؤسسي</h3>
+            <p class="video-card-description">خطوات لتحقيق التميز في أداء مؤسستك</p>
+          </div>
+        </div>
+        
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="التسويق والمبيعات">
+            <div class="play-icon">
+              <i class="fas fa-play"></i>
+            </div>
+          </div>
+          <div class="video-card-content">
+            <h3 class="video-card-title">استراتيجيات التسويق والمبيعات الفعالة</h3>
+            <p class="video-card-description">كيف تزيد من حصتك السوقية وأرباحك</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Blog Section -->
+  <section class="blog section" id="blog">
+    <div class="container">
+      <h2 class="section-title">المدونة</h2>
+      <p class="section-subtitle">أحدث المقالات والنصائح في مجال الاستشارات الإدارية</p>
+      
+      <div class="blog-container">
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="أهمية التخطيط الاستراتيجي">
+          </div>
+          <div class="blog-content">
+            <h3 class="blog-title">أهمية التخطيط الاستراتيجي في تحقيق النجاح المؤسسي</h3>
+            <p class="blog-excerpt">
+              كيف يمكن للتخطيط الاستراتيجي أن يكون الفارق بين النجاح والفشل في عالم الأعمال المتغير باستمرار؟
+            </p>
+            <div class="blog-link" data-blog="1">
+              اقرأ المزيد
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="قياس مؤشرات الأداء">
+          </div>
+          <div class="blog-content">
+            <h3 class="blog-title">دليل شامل لتصميم مؤشرات الأداء الفعالة لمؤسستك</h3>
+            <p class="blog-excerpt">
+              تعرف على كيفية اختيار المؤشرات الأكثر أهمية لقياس أداء مؤسستك وتطورها.
+            </p>
+            <div class="blog-link" data-blog="2">
+              اقرأ المزيد
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+        
+        <div class="blog-card">
+          <div class="blog-image">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="إدارة التغيير">
+          </div>
+          <div class="blog-content">
+            <h3 class="blog-title">إدارة التغيير التنظيمي: كيف تتجاوز مقاومة التغيير؟</h3>
+            <p class="blog-excerpt">
+              استراتيجيات فعالة لتطبيق التغيير في مؤسستك وتجاوز مقاومة الموظفين.
+            </p>
+            <div class="blog-link" data-blog="3">
+              اقرأ المزيد
+              <i class="fas fa-arrow-left"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 40px;">
+        <div class="btn btn-primary">تصفح المدونة</div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Consultation Section -->
+  <section class="consultation section" id="consultation">
+    <div class="container">
+      <h2 class="section-title">حجز استشارة</h2>
+      <p class="section-subtitle">احجز استشارة مع خبرائنا الآن وابدأ رحلة التحسين والتطوير</p>
+      
+      <div class="consultation-form">
+        <form id="consultationForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="full-name">الاسم الكامل *</label>
+              <input type="text" id="full-name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="company">اسم الشركة/المؤسسة *</label>
+              <input type="text" id="company" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني *</label>
+              <input type="email" id="consult-email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">رقم الجوال *</label>
+              <input type="tel" id="consult-phone" required>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="service">الخدمة المطلوبة *</label>
+              <select id="service" required>
+                <option value="">اختر الخدمة</option>
+                <option value="1">خدمة التشخيص المؤسسي</option>
+                <option value="2">خدمة الجودة والتميز المؤسسي</option>
+                <option value="3">تصميم مؤشرات الأداء</option>
+                <option value="4">بناء السياسات والأدلة وإجراءات العمل</option>
+                <option value="5">التسويق وإدارة المبيعات</option>
+                <option value="6">الحوكمة والامتثال التنظيمي</option>
+                <option value="7">تحسين الكفاءة والفاعلية</option>
+                <option value="8">إعداد دراسة الجدوى الاقتصادية</option>
+                <option value="9">إعادة الهيكلة للمنظمات المتعثرة</option>
+                <option value="10">استشارات إدارة الموارد البشرية</option>
+                <option value="11">بناء خارطة التدفق ومصفوفة الصلاحيات</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="package">الباقة الاستشارية</label>
+              <select id="package">
+                <option value="">اختر الباقة</option>
+                <option value="1">الباقة الأساسية</option>
+                <option value="2">الباقة المتكاملة</option>
+                <option value="3">الباقة المتميزة</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">التاريخ المفضل *</label>
+              <input type="date" id="date" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="time">الوقت المفضل *</label>
+              <select id="time" required>
+                <option value="">اختر الوقت</option>
+                <option value="morning">الصباح (8 ص - 12 ظ)</option>
+                <option value="afternoon">بعد الظهر (1 ظ - 4 م)</option>
+                <option value="evening">المساء (5 م - 8 م)</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="details">تفاصيل إضافية</label>
+            <textarea id="details" rows="4" placeholder="أخبرنا المزيد عن احتياجاتك وأهدافك من الاستشارة"></textarea>
+          </div>
+          
+          <div class="form-group">
+            <button type="submit" class="btn btn-primary" style="width: 100%;">حجز الاستشارة</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <h2 class="section-title">تواصل معنا</h2>
+      <p class="section-subtitle">نحن هنا لمساعدتك في أي استفسار أو طلب خدمة</p>
+      
+      <div class="contact-container">
+        <div class="contact-info-box">
+          <h3 class="contact-title">معلومات التواصل</h3>
+          
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h4>العنوان</h4>
+                <p>المملكة العربية السعودية، الرياض، حي الصحافة</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <div class="contact-text">
+                <h4>الهاتف</h4>
+                <p>+966 12 345 6789</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="contact-text">
+                <h4>البريد الإلكتروني</h4>
+                <p>info@alsahab-consulting.com</p>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div class="contact-text">
+                <h4>ساعات العمل</h4>
+                <p>الأحد - الخميس: 8 صباحاً - 5 مساءً</p>
+              </div>
+            </div>
+          </div>
+          
+          <h4 style="margin-bottom: 15px;">تابعنا على:</h4>
+          <div class="social-media">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <div class="contact-form-box">
+          <h3 class="contact-title">أرسل رسالة</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name" class="form-label">الاسم الكامل</label>
+              <input type="text" id="name" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="email" class="form-label">البريد الإلكتروني</label>
+              <input type="email" id="email" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone" class="form-label">رقم الجوال</label>
+              <input type="tel" id="phone" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject" class="form-label">الموضوع</label>
+              <input type="text" id="subject" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="message" class="form-label">الرسالة</label>
+              <textarea id="message" class="form-control" rows="5" required></textarea>
+            </div>
+            
+            <div class="form-group">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <img src="assets/logo-white.png" alt="السحاب للإستشارات الإدارية" class="footer-logo">
+          <p>
+            شركة متخصصة في تقديم الاستشارات الإدارية، التخطيط الاستراتيجي، تطوير المؤسسات والأفراد، وقياس مؤشرات الأداء لتحقيق التميز المؤسسي.
+          </p>
+          <div class="social-media">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-box">
+          <h3 class="footer-title">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" data-target="home">الرئيسية</a></li>
+            <li><a class="footer-link" data-target="about">من نحن</a></li>
+            <li><a class="footer-link" data-target="services">الخدمات الاستشارية</a></li>
+            <li><a class="footer-link" data-target="packages">الباقات الاستشارية</a></li>
+            <li><a class="footer-link" data-target="video-library">مكتبة الفيديوهات</a></li>
+            <li><a class="footer-link" data-target="blog">المدونة</a></li>
+            <li><a class="footer-link" data-target="consultation">احجز استشارة</a></li>
+            <li><a class="footer-link" data-target="contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-links-box">
+          <h3 class="footer-title">خدماتنا</h3>
+          <ul class="footer-links">
+            <li><a class="footer-link" data-target="services">التشخيص المؤسسي</a></li>
+            <li><a class="footer-link" data-target="services">الجودة والتميز المؤسسي</a></li>
+            <li><a class="footer-link" data-target="services">تصميم مؤشرات الأداء</a></li>
+            <li><a class="footer-link" data-target="services">بناء السياسات والأدلة</a></li>
+            <li><a class="footer-link" data-target="services">التسويق وإدارة المبيعات</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-contact-box">
+          <h3 class="footer-title">اتصل بنا</h3>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt footer-contact-icon"></i>
+            <span>المملكة العربية السعودية، الرياض</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt footer-contact-icon"></i>
+            <span>+966 12 345 6789</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope footer-contact-icon"></i>
+            <span>info@alsahab-consulting.com</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2023 السحاب للإستشارات الإدارية. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/966123456789" class="whatsapp-btn" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <!-- Back to Top Button -->
+  <a href="#" class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </a>
+  
+  <!-- Modal -->
+  <div class="modal" id="serviceModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalServiceTitle">عنوان الخدمة</h3>
+        <button class="close-modal" id="closeModal">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalServiceBody">
+        <!-- Content will be loaded dynamically -->
+      </div>
+    </div>
+  </div>
+  
+  <!-- JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Mobile Menu Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const closeMenuBtn = document.getElementById('closeMenuBtn');
+      const navMenu = document.getElementById('navMenu');
+      
+      mobileMenuBtn.addEventListener('click', () => {
+        navMenu.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+      
+      closeMenuBtn.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      });
+      
+      // Navigation functionality
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = document.querySelectorAll('.section');
+      
+      // Function to switch sections
+      function switchSection(target) {
+        // Hide all sections
+        sections.forEach(section => {
+          section.classList.remove('active');
+        });
+        
+        // Show target section
+        document.getElementById(target).classList.add('active');
+        
+        // Update active nav link
+        navLinks.forEach(link => {
+          link.classList.remove('active');
+          if(link.getAttribute('data-target') === target) {
+            link.classList.add('active');
+          }
+        });
+        
+        // Close mobile menu
+        navMenu.classList.remove('active');
+        document.body.style.overflow = 'auto';
+        
+        // Scroll to top
+        window.scrollTo(0, 0);
+      }
+      
+      // Add event listeners to nav links
+      navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+          const target = this.getAttribute('data-target');
+          switchSection(target);
+        });
+      });
+      
+      // Add event listeners to buttons
+      document.querySelectorAll('[data-target]').forEach(element => {
+        if(element.tagName !== 'DIV' || element.classList.contains('nav-link')) return;
+        
+        element.addEventListener('click', function() {
+          const target = this.getAttribute('data-target');
+          switchSection(target);
+        });
+      });
+      
+      // Hero Slider
+      let currentSlide = 0;
+      const slides = document.querySelectorAll('.hero-slide');
+      const slideCount = slides.length;
+      
+      function showSlide(index) {
+        slides.forEach((slide, i) => {
+          slide.classList.remove('active');
+          if (i === index) {
+            slide.classList.add('active');
+          }
+        });
+      }
+      
+      function nextSlide() {
+        currentSlide = (currentSlide + 1) % slideCount;
+        showSlide(currentSlide);
+      }
+      
+      // Start slideshow
+      showSlide(0);
+      setInterval(nextSlide, 5000);
+      
+      // Modal functionality
+      const modal = document.getElementById('serviceModal');
+      const modalTitle = document.getElementById('modalServiceTitle');
+      const modalBody = document.getElementById('modalServiceBody');
+      const closeModalBtn = document.getElementById('closeModal');
+      
+      // Service Data
+      const servicesData = {
+        1: {
+          title: "خدمة التشخيص المؤسسي",
+          image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "في بيئة عمل مليئة بالتحديات والمنافسة، تحتاج المؤسسات إلى التوقف والتأمل في واقعها الداخلي والخارجي لفهم مكامن القوة وتحديد جوانب التحسين. نحن في \"قمم السحاب\" نقدم لك خدمة التشخيص المؤسسي كأداة استراتيجية فعالة تُمكنك من إعادة تقييم وضع مؤسستك بكل احترافية وموضوعية.",
+          features: [
+            "تحليل شامل لواقع المؤسسة الداخلي (الهيكل، الموارد، القدرات، الكفاءات).",
+            "تحديد نقاط القوة واستثمارها بفعالية.",
+            "الكشف عن جوانب الضعف والعمل على معالجتها.",
+            "استكشاف الفرص المتاحة في السوق ووضع خطة لاستغلالها.",
+            "رصد التهديدات المحتملة ووضع سيناريوهات للتعامل معها."
+          ],
+          why: "لأنها تمنحك رؤية واضحة تساعدك على اتخاذ قرارات أكثر دقة، وترسم لك طريقًا لتطوير الأداء المؤسسي، وتحقيق التوازن بين الإمكانيات الحالية والطموحات المستقبلية. من خلال هذه الخدمة، تضع يدك على نقاط التأثير الحقيقي في منظومة عملك، وتبدأ أولى خطوات التحول المؤسسي الذكي."
+        },
+        2: {
+          title: "خدمة الجودة والتميز المؤسسي",
+          image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "في زمن أصبحت فيه الجودة والتميّز من أهم عوامل الاستمرارية والنجاح، لم يعد الاكتفاء بتقديم خدمات جيدة كافيًا. التميّز هو ما يصنع الفرق ويجذب العملاء ويكسب ثقتهم. نحن نساعدك على بناء ثقافة داخلية تقوم على معايير الجودة العالية والتميز في الأداء.",
+          features: [
+            "تصميم وتنفيذ نظام متكامل لإدارة الجودة داخل المؤسسة.",
+            "مراجعة وتحسين الإجراءات التشغيلية لضمان الكفاءة والفعالية.",
+            "تدريب فرق العمل على أفضل ممارسات التميز المؤسسي.",
+            "تعزيز بيئة العمل وتحفيز الموظفين نحو الإبداع والتطوير المستمر.",
+            "وضع معايير قياس واضحة لرضا العملاء وتحسين تجربة المتعاملين."
+          ],
+          why: "لأنها تمنحك سمعة قوية في السوق تعكس احترافيتك، وتزيد من إنتاجية المؤسسة وتقلل التكاليف التشغيلية، وتحفز داخليًا نحو الأداء الأفضل، وتوفر جاهزية عالية للمنافسة محليًا وإقليميًا."
+        },
+        3: {
+          title: "تصميم مؤشرات الأداء (KPIs)",
+          image: "https://images.unsplash.com/photo-1581091226033-d5c48150dbaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "في عالم الأعمال، لا يكفي أن تعمل بجد، بل يجب أن تعمل بذكاء. نقدم لك خدمة تصميم مؤشرات الأداء الرئيسية (KPIs) المصممة خصيصًا لمجال عملك، حتى تتمكن من قياس تقدمك، وتتبع أداء فرقك، وتقييم مدى تحقيق الأهداف بدقة وشفافية.",
+          features: [
+            "تحديد المؤشرات الأكثر أهمية لمجالك (إنتاجية، جودة، كفاءة مالية، رضا العملاء...).",
+            "تصميم تقارير دورية تسهّل عليك مراقبة الأداء لحظة بلحظة.",
+            "بناء لوحات تحكم مرئية تساعدك في اتخاذ قرارات فورية مبنية على بيانات دقيقة.",
+            "تدريب الفرق الإدارية على استخدام المؤشرات وتفسير نتائجها."
+          ],
+          why: "لأنها تمنحك القدرة على رؤية الصورة الكاملة لأداء المؤسسة، وتساعدك في اكتشاف الانحرافات مبكرًا قبل أن تتحول إلى مشكلات حقيقية. من خلال KPIs دقيقة ومدروسة، تستطيع توجيه الجهود نحو الأهداف الفعلية."
+        },
+        4: {
+          title: "بناء السياسات والأدلة وإجراءات العمل",
+          image: "https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "أساس راسخ لإدارة فاعلة وشفافة في رحلة التطوير المؤسسي، لا تكتمل الخطط التشغيلية دون دليل واضح يضبط الأداء ويوجه العمليات. في \"قمم السحاب\"، نساعدك على بناء سياسات وأدلة وإجراءات عمل تعزز الكفاءة، وتحسن الإنتاجية، وتضمن الالتزام.",
+          features: [
+            "صياغة سياسات متوافقة مع الأنظمة والتشريعات.",
+            "إعداد أدلة عمل تفصيلية تسهّل تنفيذ المهام.",
+            "تصميم إجراءات واضحة تسند المسؤوليات وتوحد الجهود.",
+            "نظام متكامل لمتابعة الأداء وتقييمه وفق معايير مؤسسية."
+          ],
+          why: "لأنها تمنح مؤسستك إطارًا موحدًا يضبط العمل ويمنع الارتباك، وتساعد على اتخاذ قرارات مدروسة، وتحقيق التناسق بين الإدارات. هذه الخدمة خطوة جوهرية نحو أداء مؤسسي منظم، احترافي، ومتوافق مع استراتيجيات النمو والتطوير."
+        },
+        5: {
+          title: "التسويق وإدارة المبيعات",
+          image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80",
+          description: "نقودك نحو أسواق أوسع ومبيعات أقوى في عالم مليء بالمنافسين، تحتاج إلى استراتيجيات تسويق مبتكرة وإدارة مبيعات فعالة لرفع أرباحك وبناء قاعدة عملاء مستدامة. \"قمم السحاب\" توفر لك خدمات متكاملة تسهم في تطوير منتجاتك وتسويقها بذكاء.",
+          features: [
+            "تحليل السوق واكتشاف فرص المنتجات الجديدة.",
+            "تصميم حملات تسويقية موجهة تعزز وعي العملاء.",
+            "إدارة فرق المبيعات وتنظيم عمليات البيع.",
+            "تحسين التواصل مع العملاء وتوسيع قاعدة السوق."
+          ],
+          why: "لأنها تفتح أمامك أبواب التوسع وتساعدك على قراءة السوق بشكل أدق، وتطوير خدماتك باستمرار. من خلال استراتيجيات التسويق والمبيعات المتكاملة، تحقق نموًا حقيقيًا في الأرباح، وتحافظ على موقعك في السوق بمرونة واحتراف."
+        },
+        6: {
+          title: "الحوكمة والامتثال التنظيمي",
+          image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2015&q=80",
+          description: "نحو إدارة فعالة وامتثال شامل في عالم الأعمال المتطور، تعتبر الحوكمة والامتثال التنظيمي أساس نجاح المؤسسات. فهم كيفية إدارة العمليات والامتثال للقوانين يعزز من كفاءة الأداء ويقلل المخاطر.",
+          features: [
+            "إنشاء قواعد ومبادئ لإدارة فعالة.",
+            "ضمان الشفافية والمساءلة.",
+            "حماية حقوق المساهمين وأصحاب المصلحة.",
+            "توزيع الأدوار والمسؤوليات بوضوح."
+          ],
+          why: "لأنها تضمن لك التوافق مع القوانين وتساعد على بناء سمعة قوية وثقة مع المستثمرين. من خلال تحسين الحوكمة، يمكنك تحقيق استقرار ونمو مستدام في أعمالك، مما يضمن لك مواجهة التحديات بكفاءة."
+        },
+        7: {
+          title: "تحسين الكفاءة والفاعلية",
+          image: "https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "نحو أداء متميز وزيادة الإنتاجية تعتبر الكفاءة والفاعلية من العناصر الأساسية لتحقيق النجاح في أي منظمة. تحسين هذه الجوانب يدعم تحقيق الأهداف ويعزز من سمعة المؤسسة.",
+          features: [
+            "استراتيجيات لتحسين كفاءة العمل.",
+            "أدوات لقياس الفاعلية وتحقيق الأهداف.",
+            "برامج تدريبية لتعزيز مهارات الموظفين."
+          ],
+          why: "لأنها تساعدك على تحقيق توازن بين الموارد والإنجازات، مما يؤدي إلى زيادة الإنتاجية وتحسين جودة الخدمات."
+        },
+        8: {
+          title: "إعداد دراسة الجدوى الاقتصادية",
+          image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "نحو اتخاذ قرارات استثمارية مدروسة تعتبر دراسة الجدوى خطوة حيوية قبل بدء أي مشروع، حيث تساعدك على تقييم الفكرة ومعرفة المخاطر والعوائد المحتملة.",
+          features: [
+            "تحليل شامل للسوق والفرص المتاحة.",
+            "تقدير التكاليف والعوائد المتوقعة.",
+            "دراسة قانونية لتوافق المشروع مع الأنظمة."
+          ],
+          why: "لأنها تمنحك رؤية واضحة حول نجاح المشروع وتساعدك في اتخاذ قرارات مدروسة تضمن استدامته."
+        },
+        9: {
+          title: "إعادة الهيكلة للمنظمات المتعثرة",
+          image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "نحو استعادة القدرة التنافسية تحتاج المنظمات المتعثرة إلى إعادة هيكلة لتحسين الأداء وزيادة الأرباح من خلال تقييم شامل للأصول.",
+          features: [
+            "تحليل شامل للوضع المالي والتنظيمي.",
+            "استراتيجيات لخفض التكاليف وزيادة الكفاءة.",
+            "خطط لتلبية احتياجات العملاء بشكل أفضل."
+          ],
+          why: "لأنها تساعدك على إنقاذ المنشأة واستعادة قدرتها على النمو، مما يضمن لك استمرارية الأعمال في بيئة تنافسية."
+        },
+        10: {
+          title: "استشارات إدارة الموارد البشرية",
+          image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "نحو تحسين إدارة الكفاءات البشرية تعتبر إدارة الموارد البشرية أحد العوامل الأساسية لنجاح أي منظمة، حيث تساهم في تعزيز الكفاءة وتحفيز الموظفين.",
+          features: [
+            "استشارات لتقييم أداء الموظفين.",
+            "دعم في تطوير بيئة عمل إيجابية.",
+            "استراتيجيات لتحفيز الالتزام المهني."
+          ],
+          why: "لأنها تضمن لك تحقيق أقصى استفادة من الموارد البشرية وتعزز من أداء المؤسسة بشكل عام."
+        },
+        11: {
+          title: "بناء خارطة التدفق ومصفوفة الصلاحيات",
+          image: "https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          description: "نحو تنظيم فعال وقرارات محسوبة تساعد خرائط التدفق ومصفوفة الصلاحيات في تنظيم سير العمل وتحسين كفاءة اتخاذ القرارات داخل المنظمة.",
+          features: [
+            "تصميم خرائط تدفق واضحة للعمليات.",
+            "إنشاء مصفوفة RACI لتحديد الأدوار.",
+            "تحسين التواصل بين أعضاء الفريق."
+          ],
+          why: "لأنها تضمن لك وضوح الأدوار والمسؤوليات، مما يقلل من الارتباك ويزيد من فعالية العمل الجماعي."
+        }
+      };
+
+      // Blog Data
+      const blogData = {
+        1: {
+          title: "أهمية التخطيط الاستراتيجي في تحقيق النجاح المؤسسي",
+          image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+          content: `
+            <p>في عالم الأعمال سريع التغير، يظل التخطيط الاستراتيجي هو الحجر الأساس لنجاح أي مؤسسة. لكن ما الذي يجعل التخطيط الاستراتيجي ضرورة ملحة في عصرنا الحالي؟</p>
+            
+            <h4>ما هو التخطيط الاستراتيجي؟</h4>
+            <p>التخطيط الاستراتيجي هو عملية منهجية لتحديد اتجاه المؤسسة، واتخاذ القرارات حول تخصيص الموارد لمتابعة هذا الاتجاه. يتضمن وضع رؤية ورسالة وأهداف واضحة، وتحديد الإجراءات اللازمة لتحقيق هذه الأهداف.</p>
+            
+            <h4>فوائد التخطيط الاستراتيجي</h4>
+            <ul>
+              <li>يوفر رؤية واضحة للمستقبل</li>
+              <li>يساعد في تحديد الأولويات</li>
+              <li>يحسن عملية اتخاذ القرار</li>
+              <li>يزيد من كفاءة تخصيص الموارد</li>
+              <li>يعزز القدرة على التكيف مع التغيرات</li>
+              <li>يحسن التواصل والتفاهم داخل المؤسسة</li>
+            </ul>
+          `
+        },
+        // ... other blog data
+      };
+
+      // Open modal for services
+      document.querySelectorAll('.service-link').forEach(link => {
+        link.addEventListener('click', function() {
+          const serviceId = this.getAttribute('data-service');
+          const service = servicesData[serviceId];
+          
+          if (service) {
+            modalTitle.textContent = service.title;
+            
+            modalBody.innerHTML = `
+              <div class="modal-image">
+                <img src="${service.image}" alt="${service.title}">
+              </div>
+              <p class="modal-description">${service.description}</p>
+              
+              <div class="modal-features">
+                <h4>ما الذي نقدمه لك؟</h4>
+                ${service.features.map(feature => `
+                  <div class="modal-feature">
+                    <i class="fas fa-check-circle"></i>
+                    <div class="modal-feature-content">
+                      <div class="modal-feature-title">${feature}</div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+              
+              <div class="modal-why">
+                <h4>لماذا تحتاج هذه الخدمة؟</h4>
+                <p>${service.why}</p>
+              </div>
+            `;
+            
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+          }
+        });
+      });
+      
+      // Open modal for blog posts
+      document.querySelectorAll('.blog-link').forEach(link => {
+        link.addEventListener('click', function() {
+          const blogId = this.getAttribute('data-blog');
+          const blog = blogData[blogId];
+          
+          if (blog) {
+            modalTitle.textContent = blog.title;
+            
+            modalBody.innerHTML = `
+              <div class="modal-image">
+                <img src="${blog.image}" alt="${blog.title}">
+              </div>
+              <div class="modal-content">
+                ${blog.content}
+              </div>
+            `;
+            
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+          }
+        });
+      });
+      
+      // Close modal
+      closeModalBtn.addEventListener('click', function() {
+        modal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      });
+      
+      // Close modal when clicking outside
+      modal.addEventListener('click', function(e) {
+        if (e.target === modal) {
+          modal.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        }
+      });
+      
+      // Form submissions
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('تم إرسال رسالتك بنجاح، سنتواصل معك قريباً!');
+        this.reset();
+      });
+      
+      document.getElementById('consultationForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('تم حجز استشارتك بنجاح، سيتواصل معك أحد مستشارينا قريباً!');
+        this.reset();
+      });
+      
+      // Back to top button functionality
+      const backToTopBtn = document.getElementById('backToTop');
+      
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+          backToTopBtn.classList.add('active');
+        } else {
+          backToTopBtn.classList.remove('active');
+        }
+      });
+      
+      backToTopBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
